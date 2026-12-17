@@ -7,7 +7,7 @@
 
 ## 📱 Скачать APK
 (## 📱 Скачать APK
-👉 [Скачать BarsikClicker.apk](./barsikclicker.apk) )
+👉 [Скачать BarsikClicker.apk](https://github.com/s49207199-stack/barsik-clicker/releases/tag/)
 
 ## 🐾 О игре
 Кликай по Барсику, зарабатывай рыбок, покупай улучшения (от миски до Чёрной дыры) и становись миллионером!
