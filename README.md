@@ -15,6 +15,7 @@
 ## 🛠️ Технологии
 - HTML
 - CSS
+- ChatGPT (ИИ-помощник)
 - DeepSeek (ИИ-помощник)
 - JavaScript
 - Claude (ИИ-помощник)
